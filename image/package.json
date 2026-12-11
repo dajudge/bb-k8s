@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "@openai/codex": "0.169.0",
-    "bb-app": "0.50.1"
+    "bb-app": "0.51.0"
   }
 }
